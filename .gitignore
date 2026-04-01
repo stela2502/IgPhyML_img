@@ -1,0 +1,8 @@
+test*
+IgPhyML_img/
+.ipynb_checkpoints
+*.swp
+*.RData
+*.sif
+*.ipynb
+build*
